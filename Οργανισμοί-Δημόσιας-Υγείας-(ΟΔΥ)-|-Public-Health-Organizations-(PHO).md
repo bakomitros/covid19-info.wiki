@@ -22,6 +22,6 @@
 * [Χρονική εξέλιξη κρουσμάτων | Cases update](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/cases-in-us.html)
 
 
-**[Παγκόσμιος Οργανισμός Υγείας (ΠΟΥ) [στα Αγγλικά] | World Health Organization (WHO)](https://www.cdc.gov/coronavirus/2019-ncov/index.html)**
+**[Παγκόσμιος Οργανισμός Υγείας (ΠΟΥ) [στα Αγγλικά] | World Health Organization (WHO)](https://www.who.int/emergencies/diseases/novel-coronavirus-2019)**
 * [Χρονική εξέλιξη κρουσμάτων | Cases update](https://experience.arcgis.com/experience/685d0ace521648f8a5beeeee1b9125cd)
 * [Καθημερινή αναφορά | Daily report](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/situation-reports)
