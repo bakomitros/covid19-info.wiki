@@ -5,8 +5,7 @@
 * [Χρονική εξέλιξη κρουσμάτων | Cases Update](https://www.arcgis.com/apps/opsdashboard/index.html#/f94c3c90da5b4e9f9a0b19484dd4bb14)
 * [Αποθετήριο δεδομένων | PHE Data Repository](https://www.gov.uk/government/publications/covid-19-track-coronavirus-cases)
 
-**[Γερμανικός ΟΔΥ - Ινστιτούτο Ρόμπερτ Κοχ [κυρίως στα Γερμανικά] | German PHO Robert Koch Institute [mostly in German]](https://www.gov.uk/government/organisations/public-health-england)**
-
+**[Γερμανικός ΟΔΥ - Ινστιτούτο Ρόμπερτ Κοχ [κυρίως στα Γερμανικά] | German PHO Robert Koch Institute [mostly in German]](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/nCoV.html)**
 * [Χρονική εξέλιξη κρουσμάτων | Cases Update](https://experience.arcgis.com/experience/478220a4c454480e823b17327b2bf1d4)
 * [Καθημερινή αναφορά [στα Γερμανικά και τα Αγγλικά] | Daily situation report [also in English]](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Situationsberichte/Gesamt.html)
 * [Επιδημιολογικά μοντέλα για τη Γερμανία | Epidemiological models for Germany](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Modellierung_Deutschland.pdf?__blob=publicationFile)
