@@ -1,6 +1,6 @@
 # Welcome to the covid19-info wiki!
 
-Σε αυτό το μικρό wiki θα βρείτε συνδέσμους σε αποθετήρια δεδομένων που δημιουργούνται από ακαδημαϊκό ή ερασιτεχνικό ενδιαφέρον, μερικές επιστημονικές δημοσιεύσεις από την ακαδημαϊκή κοινότητα και αναφορές εθνικών και διακρατικών οργανισμών δημόσιας υγείας.
+Σε αυτό το μικρό wiki θα βρείτε συνδέσμους σε αποθετήρια δεδομένων που δημιουργούνται από ακαδημαϊκό ή ερασιτεχνικό ενδιαφέρον, μερικές επιστημονικές δημοσιεύσεις από την ακαδημαϊκή κοινότητα, αναφορές εθνικών και διακρατικών οργανισμών δημόσιας υγείας καθώς και σχετική αρθρογραφία σε έντυπα ή ηλεκτρονικά μέσα.
 
 **Σημειώσεις:**
 
@@ -10,7 +10,7 @@
 
 ***
 
-In this tiny wiki you can find links to data repositories coming from an academic or a hobbyist perspective, a few articles from the medical literature and reports from national and intergovernmental public health organizations.
+In this tiny wiki you can find links to data repositories coming from an academic or a hobbyist perspective, a few articles from the medical literature, reports from national and intergovernmental public health organizations and articles in print or digital/social media.
 
 **Notes:**
 
